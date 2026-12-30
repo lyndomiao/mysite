@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>一路走来</title>
+    <meta name="description" content="记下上学时的趣事、踢球的那些下午，还有一路上遇见的人和风景。">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#home" aria-label="返回首页">
+        <canvas width="24" height="18"></canvas>
+      </a>
+      <nav id="links">
+        <a href="#home" class="active">首页</a>
+        <a href="#learn">上学</a>
+        <a href="#work">工作</a>
+        <a href="#life">生活</a>
+        <a href="#travel">足迹</a>
+        <a href="#thanks">致谢</a>
+      </nav>
+      <div class="tools">
+        <button id="music" type="button" aria-label="播放背景音乐" aria-pressed="false" title="播放背景音乐">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <g class="rest">
+              <path d="M8 17V6l12-3v12M8 10l12-3" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round"/>
+              <ellipse cx="5.5" cy="18" rx="3.5" ry="2.8"/>
+              <ellipse cx="17.5" cy="15.5" rx="3.5" ry="2.8"/>
+            </g>
+            <path class="playing" d="M6 5h4v14H6zm8 0h4v14h-4z"/>
+          </svg>
+        </button>
+        <span role="status" hidden id="musicError">音乐暂时无法播放，点击重试</span>
+        <button id="theme" aria-label="切换夜景" title="切换日夜">☾</button>
+        <button id="menu" aria-expanded="false" aria-controls="links" aria-label="展开导航">☰</button>
+      </div>
+    </header>
+    <div id="home">
+      <canvas id="view" role="img" aria-label="一位背包客站在开满野花的山坡上，眺望远方的雪山和湖泊"></canvas>
+      <div class="intro">
+        <h1>
+          <b>一路走来</b>
+          <span>上学时，考过满分，也考过 40 分；</span>
+          <span>自学编程，十年前写的软件，今天还有人在用；</span>
+          <span>踢球时，从前锋踢到守门员，再到退役；</span>
+          <span>从初到非洲，辗转于不同的国家，到如今即将离开这里。</span>
+          <span>无论身在何处，都想尽可能地去体验不一样的生活。</span>
+        </h1>
+      </div>
+    </div>
+    <main>
+      <section id="learn">
+        <aside>上学</aside>
+        <article>
+          <h2>满分和 40 分，我都考过</h2>
+          <p>我好像一直都不太害怕从头开始学一样东西。这大概跟我从初中开始就习惯了自学有关。</p>
+          <p>那时候做完作业，只要有一份标准答案，自己就能弄明白哪里做错了、为什么做错了。有时候还会再想想，有没有其他的解题思路。</p>
+          <p>上了大学以后，遇到自己喜欢的课程，比如高等数学、物理，我会主动把课后所有的练习题都做一遍，最后也考过满分。对于不喜欢的课程（主要是专业课），却一点时间都不想投入。</p>
+          <p>最低的一门课考了 40 分，挂科了。</p>
+          <p>这个分数确实有点离谱，因为那门课光实验就占了 30 分，而实验我可是做了的。也就是说，理论考试可能只考了十几分……</p>
+          <h3>读研时，我写了一套主轴设计软件</h3>
+          <p>读研期间，我开始自学编程，前前后后花了两年多的时间，写了一套主轴设计软件。</p>
+          <figure id="rotor">
+            <button type="button" class="photo" aria-label="放大查看主轴设计软件演示">
+              <img width="1072" height="708" loading="lazy" decoding="async" alt="主轴设计与分析工具集 · 三维主轴模型演示" src="images/rotorstudio.gif">
+            </button>
+            <figcaption>主轴设计与分析工具集 · 点击放大查看</figcaption>
+          </figure>
+          <p>听说我毕业以后，这套软件陆续在一些科研院所和企业得到了应用。</p>
+          <p>当时埋头写代码的时候，大概也没想到，自己在学校里写的软件，十年之后居然还有人在用。</p>
+          <p>这也是我整个程序员生涯中最骄傲的作品。</p>
+        </article>
+      </section>
+      <section id="work">
+        <aside>工作</aside>
+        <article>
+          <h2>从写代码到做方案</h2>
+          <p>工作的前六年，我主要做软件开发和架构设计，后来转岗成为解决方案架构师，期间也获得过一些荣誉。</p>
+          <p>大学时，有位老师跟我们聊过怎么做好自己的本职工作。拿学生来说，无非就是按时上课、认真听讲、完成作业。</p>
+          <p>工作这么多年，越来越觉得，能一直把自己的本职工作做好，其实也挺不容易的。</p>
+          <h3>“能学会”和“已经会了”</h3>
+          <p>以前带新员工的时候，我一般会先问问对方今后有什么打算。</p>
+          <p>有的人希望尽快成长，多承担一些有挑战性的工作。有的人则希望做好自己的本职工作，给生活多留些时间。我觉得都挺好。毕竟，每个人对生活都有自己的安排。</p>
+          <p>我一直相信，每个人都有自己独特的闪光点。哪怕一个人在某项工作上表现一般，换一项工作，甚至在工作之外，也一定有他特别擅长、让人佩服的地方。</p>
+          <p>不过有时候，我还是会不自觉地站在自己的角度考虑问题。起初觉得“这些东西他应该很快就能学会”，慢慢就变成了“这件事他应该能做”。</p>
+          <p>“能学会”和“已经会了”，中间的那段过程，有时候就这么被我给省略了。无形中对别人的要求也就高了一些。</p>
+        </article>
+      </section>
+      <section id="life">
+        <aside>生活</aside>
+        <article>
+          <h2>从前锋，一路踢到了退役</h2>
+          <p>从小到大，最早也是持续时间最长的爱好便是体育，其中最喜欢的还是足球。</p>
+          <p>初中时开始玩《实况足球》，还真从游戏里学到了不少足球技巧。上了高中，加入了校足球队，学习不忙的时候能踢一整个下午，踢完了还有精力再去打会儿篮球。</p>
+          <p>那时候整天想着踢球，班主任觉得我的心思没全放在学习上，略带讽刺地跟我说过一句话：</p>
+          <blockquote>“你是学习好的同学里踢球最好的，也是踢球好的同学里学习最好的。”</blockquote>
+          <p>现在想想，这话听起来倒也像是在夸我。</p>
+          <p>后来因为一些原因，成绩没以前那么好了。高考语文也只考了 92 分，刚刚及格，高中生涯就这样带着些遗憾结束了。</p>
+          <p>在往后的很多个晚上，我还会梦到自己在考语文。离考试结束只剩下 30 分钟了，还有两篇阅读理解没做，作文也一个字没写。</p>
+          <p>扯远了，接着说足球。</p>
+          <p>上了大学，我加入了院足球队，后来还当过一阵子老乡足球队的队长。可惜自己在很多方面都不太自律，平时也没怎么认真锻炼身体，身体素质一年不如一年，球场上的位置也越踢越靠后。从前锋到中场，再到后卫，甚至还当过守门员。</p>
+          <p>2023 年，膝盖一直不太舒服。放在以前，基本上再踢几场球也就好了。那次还是去医院检查了一下，结果是半月板三度撕裂。医生说，再严重一点就可能影响正常走路了，必须做手术。</p>
+          <p>就这样，我也算是正式“退役”了。</p>
+          <p>现在每每看到别人踢球，往球场上一望，满眼都是自己二十来岁的影子。</p>
+          <p>多少还是有些唏嘘。</p>
+          <h3>要是能碰上中田就好了</h3>
+          <p>我本来就不太喜欢去健身房，现在就算去了，也练不了多少东西。</p>
+          <p>脚踝先天就有裂缝，后来膝盖又受了伤，连跑步都成了问题。再加上腰椎间盘突出，有些力量训练也做不了。好不容易换个项目，打网球又把手腕给拉伤了。</p>
+          <p>我后来经常想起村上春树《海边的卡夫卡》里的一段情节。</p>
+          <p>中田发现星野的腰骨有些错位，便让他趴下来，给他做指压。过程中，星野疼得几乎无法呼吸，甚至连思考的能力都没有了。然而等那阵疼痛过去，困扰他很长时间的腰酸背痛竟然也跟着消失了。</p>
+          <p>我也希望能遇到这么一位“神人”，把我身上的每一个零部件都恢复如新。</p>
+          <p>现在想想，高中那会儿，踢了一下午球，居然还能接着去打篮球。那时候哪想过，有一天会这么羡慕自己。</p>
+          <h3>读书和看电影</h3>
+          <p>读过的书里，印象比较深的两位作者是村上春树和豆豆。工作以后，经常觉得焦虑，也很少能静下心来好好读完几本书了。</p>
+          <p>电影倒是一直都很喜欢看。</p>
+          <p>大学的时候，陆陆续续收集了上百部国内外经典电影。为了保存这些电影，前前后后买了三个移动硬盘。</p>
+          <p>有些电影看完很多年了，偶尔想起其中的某个情节，依然会有一些新的感受。</p>
+        </article>
+      </section>
+      <section id="travel">
+        <aside>足迹</aside>
+        <article>
+          <h2>继续体验不同的生活</h2>
+          <p>我一直喜欢去不同的地方，感受不同的文化，看看生活在不同环境里的人，平常是怎么度过一天的。这大概也是我为什么总喜欢变化。</p>
+          <p>2024 年 4 月，我第一次踏上非洲的土地。转眼间，两年多过去了，如今也即将离开这里。</p>
+          <p>这两年多，陆续去了埃及、摩洛哥、埃塞俄比亚、科特迪瓦、刚果、吉布提、土耳其和西班牙。</p>
+          <p>我喜欢发现生活中美好的事物，喜欢看星星，也喜欢拍风景。到了一个陌生的地方，哪怕只是漫无目的地四处走走、随便看看，也会觉得挺有意思。</p>
+          <p>希望以后还有机会，也还有精力，去更多的地方，看看更大的世界，继续体验不同的生活。</p>
+          <div id="gallery">
+            <svg width="0" height="0"  aria-hidden="true">
+              <defs>
+                <filter id="parisDetail" color-interpolation-filters="sRGB">
+                  <feGaussianBlur stdDeviation="1.15" edgeMode="duplicate" result="soft"/>
+                  <feComposite in="SourceGraphic" in2="soft" operator="arithmetic" k2="1.3" k3="-.3"/>
+                </filter>
+              </defs>
+            </svg>
+            <h3>沿途随拍</h3>
+            <figure data-num="3">
+              <button class="photo" aria-label="放大查看 开罗上空 · 城市与沙漠之间的金字塔">
+                <img width="1640" height="1080" loading="lazy" decoding="async" alt="开罗上空 · 城市与沙漠之间的金字塔" src="images/cairo-pyramids.jpg">
+              </button>
+              <figcaption>开罗上空 · 城市与沙漠之间的金字塔</figcaption>
+            </figure>
+            <div class="album egypt">
+              <figure data-num="4">
+                <button class="photo" aria-label="放大查看 卢克索 · 柱廊里的光影">
+                  <img width="1080" height="1440" loading="lazy" decoding="async" alt="卢克索 · 柱廊里的光影" src="images/luxor-temple.jpg">
+                </button>
+                <figcaption>卢克索 · 柱廊里的光影</figcaption>
+              </figure>
+              <figure data-num="5">
+                <button class="photo" aria-label="放大查看 卢克索 · 清晨的热气球">
+                  <img width="1440" height="1080" loading="lazy" decoding="async" alt="卢克索 · 清晨的热气球" src="images/luxor-balloons.jpg">
+                </button>
+                <figcaption>卢克索 · 清晨的热气球</figcaption>
+              </figure>
+              <figure data-num="0">
+                <button class="photo" aria-label="放大查看 赫尔格达 · 红海里的鱼群">
+                  <img width="1920" height="1080" loading="lazy" decoding="async" alt="赫尔格达 · 红海里的鱼群" src="images/hurghada.jpg">
+                </button>
+                <figcaption>赫尔格达 · 红海里的鱼群</figcaption>
+              </figure>
+            </div>
+            <div class="album street">
+              <figure data-num="12">
+                <button class="photo" aria-label="放大查看 吉布提 · 蓝天下的红海口岸">
+                  <img width="2240" height="1600" loading="lazy" decoding="async" alt="吉布提 · 蓝天下的红海口岸" src="images/djibouti.jpg">
+                </button>
+                <figcaption>吉布提 · 蓝天下的红海口岸</figcaption>
+              </figure>
+              <figure data-num="9">
+                <button class="photo" aria-label="放大查看 阿比让 · 树荫下的集市">
+                  <img width="1760" height="1320" loading="lazy" decoding="async" alt="阿比让 · 树荫下的集市" src="images/abidjan.jpg">
+                </button>
+                <figcaption>阿比让 · 树荫下的集市</figcaption>
+              </figure>
+            </div>
+            <div class="album air">
+              <figure data-num="7">
+                <button class="photo" aria-label="放大查看 亚的斯亚贝巴 · 城市风光">
+                  <img width="1679" height="1280" loading="lazy" decoding="async" alt="亚的斯亚贝巴 · 城市风光" src="images/addis-ababa.jpg">
+                </button>
+                <figcaption>亚的斯亚贝巴 · 城市风光</figcaption>
+              </figure>
+              <figure data-num="11">
+                <button class="photo" aria-label="放大查看 巴黎 · 俯瞰塞纳河">
+                  <img width="1706" height="1280" loading="lazy" decoding="async" alt="巴黎 · 俯瞰塞纳河" src="images/paris.jpg">
+                </button>
+                <figcaption>巴黎 · 俯瞰塞纳河</figcaption>
+              </figure>
+            </div>
+            <div class="album sea">
+              <figure data-num="1">
+                <button class="photo" aria-label="放大查看 卡萨布兰卡 · 海边垂钓的人">
+                  <img width="2240" height="1408" loading="lazy" decoding="async" alt="卡萨布兰卡 · 海边垂钓的人" src="images/casablanca-fishing.jpg">
+                </button>
+                <figcaption>卡萨布兰卡 · 海边垂钓的人</figcaption>
+              </figure>
+              <figure data-num="8">
+                <button class="photo" aria-label="放大查看 伊斯坦布尔 · 暮色中的大桥">
+                  <img width="1539" height="1022" loading="lazy" decoding="async" alt="伊斯坦布尔 · 暮色中的大桥" src="images/istanbul.jpg">
+                </button>
+                <figcaption>伊斯坦布尔 · 暮色中的大桥</figcaption>
+              </figure>
+            </div>
+            <div class="album game">
+              <figure data-num="6">
+                <button class="photo" aria-label="放大查看 巴塞罗那 · 诺坎普的 10 号球衣">
+                  <img width="2240" height="1302" loading="lazy" decoding="async" alt="巴塞罗那 · 诺坎普的 10 号球衣" src="images/camp-nou.jpg">
+                </button>
+                <figcaption>巴塞罗那 · 诺坎普的 10 号球衣</figcaption>
+              </figure>
+              <figure data-num="2">
+                <button class="photo" aria-label="放大查看 卡萨布兰卡 · 海边练球的少年">
+                  <img width="2240" height="1680" loading="lazy" decoding="async" alt="卡萨布兰卡 · 海边练球的少年" src="images/casablanca-football.jpg">
+                </button>
+                <figcaption>卡萨布兰卡 · 海边练球的少年</figcaption>
+              </figure>
+            </div>
+          </div>
+          <p>这些照片里，我很喜欢最后那张。卡萨布兰卡的夕阳下，一个少年独自在海边练球。</p>
+          <p>走了这么远，看到那个少年，想起的还是自己高中时在球场上度过的那些下午。</p>
+        </article>
+      </section>
+      <section id="thanks">
+        <aside>致谢</aside>
+        <article>
+          <h2>想跟大家说声谢谢</h2>
+          <p>这些年，认识了很多人。和其中一些人共事了好几年，打过无数次电话，开过无数次会议，却至今未曾谋面，说起来也只能算是“网友”。</p>
+          <p>其实一直以来，我的运气都挺好的，遇到的领导和同事大都很好。从大家身上学到了很多东西，也收获了不少珍贵的友谊。</p>
+          <p>一直想找个机会，跟大家说声谢谢。</p>
+          <p>我想，很多年以后，再回忆起这段日子，曾经做过的项目、遇到的问题、一起讨论过的事情，或许都已经记不太清了，但应该还会记得当时一起做这些事情的人。</p>
+          <p>很高兴认识你们。</p>
+          <p><strong>有缘再会，一切安好。</strong></p>
+          <p class="continued">未完待续……</p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <span id="views" title="由不蒜子提供统计">本站浏览量 <span aria-live="polite" id="viewStatus">加载中…</span>
+        <strong hidden id="busuanzi_value_site_pv"></strong>
+        <span hidden id="viewUnit">次</span>
+      </span>
+      <a href="#home">回到山顶</a>
+    </footer>
+    <dialog aria-label="照片浏览">
+      <button id="closepic" aria-label="关闭">×</button>
+      <img id="large" alt="">
+      <div class="viewerbar">
+        <button aria-label="上一张" id="prevpic">←</button>
+        <span aria-live="polite"></span>
+        <button aria-label="下一张" id="nextpic">→</button>
+      </div>
+    </dialog>
+    <script src="js/main.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+    <script src="js/counter.js" defer></script>
+    <audio id="soundtrack" autoplay loop preload="auto" src="music/WindyHill.mp3"></audio>
+    <script src="js/music.js" defer></script>
+  </body>
+</html>
